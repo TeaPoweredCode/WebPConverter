@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ConsoleApp/ConsoleApp.csproj" />
+  <Project Path="WebPFileConverter/WebPFileConverter.csproj" Id="bcb66226-1e1a-4d73-9d7c-e72807f7b476" />
+  <Project Path="WindowsApp/WindowsApp.csproj" />
+</Solution>
